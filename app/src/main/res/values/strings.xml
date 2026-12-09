@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PaperShade</string>
+    <string name="tile_label">블루라이트 필터</string>
+    <string name="tile_needs_setup">설정 필요</string>
+    <string name="accessibility_description">화면 전체(상태바와 내비게이션 바 포함)에 블루라이트 필터를 표시하고, 앱별 규칙을 적용하기 위해 현재 열린 앱의 이름만 확인합니다. 화면 내용은 읽지 않습니다.</string>
+
+    <string name="permission_message">필터를 표시하려면 접근성에서 PaperShade를 켜야 합니다.</string>
+    <string name="permission_restricted">설정이 비활성으로 보이면 앱 정보 → ⋮ → 제한된 설정 허용을 먼저 누르세요.</string>
+    <string name="open_accessibility">접근성 설정</string>
+    <string name="open_app_info">앱 정보</string>
+
+    <string name="filter">필터</string>
+    <string name="section_look">모양</string>
+    <string name="temperature">색온도</string>
+    <string name="intensity">강도</string>
+    <string name="dim">어둡게</string>
+    <string name="texture">질감</string>
+    <string name="texture_none">없음</string>
+    <string name="texture_paper">종이</string>
+    <string name="texture_canvas">캔버스</string>
+    <string name="texture_grain">그레인</string>
+    <string name="texture_strength">질감 강도</string>
+    <string name="texture_scale">질감 크기</string>
+
+    <string name="section_schedule">일정</string>
+    <string name="schedule_switch">시간에 맞춰 켜고 끄기</string>
+    <string name="start">시작</string>
+    <string name="end">종료</string>
+
+    <string name="section_apps">앱별 규칙</string>
+    <string name="add_app">앱 추가</string>
+    <string name="rule_on">항상 켜기</string>
+    <string name="rule_off">항상 끄기</string>
+    <string name="remove">삭제</string>
+    <string name="search_apps">앱 검색</string>
+    <string name="cancel">취소</string>
+</resources>

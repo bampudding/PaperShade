@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="2.4"
+        android:scaleY="2.4"
+        android:translateX="25.2"
+        android:translateY="25.2">
+        <path
+            android:fillColor="#FFB8692A"
+            android:fillType="evenOdd"
+            android:pathData="M7,3H14L19,8V19A2,2 0,0 1,17 21H7A2,2 0,0 1,5 19V5A2,2 0,0 1,7 3ZM7,5V12H17V9.5H12.5V5Z" />
+    </group>
+</vector>
